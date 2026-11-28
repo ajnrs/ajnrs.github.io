@@ -1,0 +1,32 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+    <g fill="none" stroke="white" stroke-width="4">
+        <circle cx="150" cy="150" r="140"/>
+        <circle cx="150" cy="150" r="130"/>
+        <path d="M150 20 V35
+                 M215 37 L207 50
+                 M263 85 L250 93
+                 M280 150 H265
+                 M263 215 L250 207
+                 M215 263 L207 250
+                 M150 280 V265
+                 M85 263 L93 250
+                 M37 215 L50 207
+                 M20 150 H35
+                 M37 85 L50 93
+                 M85 37 L93 50"/>
+    </g>
+
+    <g fill="white" font-family="Arial" font-size="30" text-anchor="middle">
+        <text x="150" y="65">12</text>
+        <text x="245" y="160">3</text>
+        <text x="150" y="255">6</text>
+        <text x="55" y="160">9</text>
+    </g>
+
+    <g stroke="white" stroke-linecap="round">
+        <line x1="150" y1="150" x2="168" y2="82" stroke-width="9"/>
+        <line x1="150" y1="150" x2="150" y2="220" stroke-width="5"/>
+    </g>
+    <circle cx="150" cy="150" r="7" fill="white"/>
+</svg>
